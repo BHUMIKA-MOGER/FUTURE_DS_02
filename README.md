@@ -171,3 +171,6 @@ The dashboard includes the following visualizations:
 ├── analysis_script.py      # Python script containing the EDA and Logistic Regression model
 └── README.md               # This documentation file
 ```
+---
+## ScreenShot
+<img width="1188" height="865" alt="Looker studio" src="https://github.com/user-attachments/assets/a742c150-142a-461b-8e5d-a0470fb850bb" />
